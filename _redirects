@@ -1,17 +1,12 @@
-# Cloudflare Pages rewrite rules for clean legal page URLs
-/buyer-terms    /buyer-terms/index.html    200
-/terms          /terms/index.html          200
-/privacy        /privacy/index.html        200
-/seller-rules   /seller-rules/index.html   200
-/refund-policy  /refund-policy/index.html  200
-# 2026-12-30 (owner audit) — ONE url per page: every *.html duplicate now 301-redirects to
-# the clean URL (so Google never sees two copies). Old links keep working, they just
-# land on the canonical address.
-/terms.html          /terms               301
-/seller-rules.html   /seller-rules        301
-/buyer-terms.html    /buyer-terms         301
-/privacy.html        /privacy             301
-/refund-policy.html  /refund-policy       301
+# 2026-12-30 (owner audit) — ONE url per page.
+# Cloudflare Pages serves a directory at its trailing-slash url (/privacy/ answers 200,
+# /privacy answers 308 -> /privacy/), so that is the canonical form. Every *.html copy
+# 301-redirects straight to the final url (no double hop).
+/terms.html          /terms/              301
+/seller-rules.html   /seller-rules/       301
+/buyer-terms.html    /buyer-terms/        301
+/privacy.html        /privacy/            301
+/refund-policy.html  /refund-policy/      301
 /index.html          /                    301
 /success.html        /success             301
 /coverage.html       /coverage            301

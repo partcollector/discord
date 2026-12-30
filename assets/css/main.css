@@ -1691,3 +1691,54 @@ input, select, textarea {
         width: 90%;     /* scale logo up inside the box */
     }
 }
+
+/* ===================================================================
+   2026-12-30 (owner) — RESPONSIVE FIXES (no horizontal scrolling on
+   any screen size). Measured overflow before the fix:
+   - 481–736 px : #header nav ul was 709 px wide  (page scrolled sideways)
+   - <= 360 px  : #header .logo box (20rem) and the hero .button
+                  (white-space:nowrap) were wider than the viewport
+   - <= 600 px  : legal tables (436 px / 397 px) pushed the page wider
+   =================================================================== */
+@media screen and (max-width: 736px) {
+    #header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    #header nav ul li a {
+        min-width: 0;
+        padding: 0 0.7rem 0 0.8rem;
+        letter-spacing: 0.1rem;
+        font-size: 0.72rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    table.legal-table,
+    table.strike-table {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #header .logo {
+        width: 100%;
+        max-width: 17rem;
+        height: 5.5rem;
+    }
+    input[type="submit"].button,
+    input[type="reset"].button,
+    input[type="button"].button,
+    .button {
+        height: auto;
+        line-height: 1.45;
+        padding-top: 0.7rem;
+        padding-bottom: 0.7rem;
+        white-space: normal;
+        max-width: 100%;
+    }
+}

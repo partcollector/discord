@@ -6,7 +6,7 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<meta name="description" content="How to join the Part Collector spare parts community on Discord - open the invite, verify your account with 2FA and accept the Community Terms." />
 		<link rel="canonical" href="https://www.partcollector.com/success" />
-		<link rel="stylesheet" href="assets/css/main.css?v=4" />
+		<link rel="stylesheet" href="assets/css/main.css?v=5" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css?v=3" /></noscript>
 		<style>
 			/* ΓöÇΓöÇ Page layout ΓöÇΓöÇ */
@@ -307,6 +307,10 @@
 			}
 
 			@media screen and (max-width: 400px) {
+/* 2026-12-30 (owner) — the flex-row step list pushed the page sideways at 320 px:
+   stack it so the numbered badge sits above the text and nothing overflows */
+			.instruction-steps li { display: block; position: relative; padding-left: 2.25rem; }
+			.instruction-steps li::before { position: absolute; left: 0; top: 0.55rem; }
 				.join-page { padding: 1.5rem 0.75rem; }
 				.join-card { padding: 1.5rem 0.85rem; }
 				.join-card h2.major { font-size: 0.95rem; letter-spacing: 0.12rem; }

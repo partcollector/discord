@@ -2,7 +2,7 @@
 /* 2026-12-30 (owner) — Source Sans Pro is SELF-HOSTED (assets/webfonts/sourcesanspro/).
    The old @import pulled the font from fonts.googleapis.com / fonts.gstatic.com on every
    page load, sending the visitor IP to Google (GDPR). No third-party request any more. */
-@import url("../webfonts/sourcesanspro/sourcesanspro.css");
+@import url("../webfonts/sourcesanspro/sourcesanspro.css?v=2");
 
 /*
 	Dimension by HTML5 UP

@@ -185,48 +185,7 @@
 		}
 		.coverage-highlight strong { color: rgba(255,255,255,0.92); }
 
-		.vote-btn {
-			display: inline-flex;
-			align-items: center;
-			justify-content: center;
-			gap: 0.4rem;
-			height: 2.2rem;
-			padding: 0 1rem;
-			box-sizing: border-box;
-			border-radius: 4px;
-			font-family: "Source Sans Pro", sans-serif;
-			font-size: 0.78rem;
-			font-weight: 600;
-			line-height: 1.2;
-			letter-spacing: 0.08rem;
-			text-transform: uppercase;
-			color: #2196f3 !important;
-			background: rgba(33, 150, 243, 0.15);
-			border: 1px solid rgba(33, 150, 243, 0.35);
-			cursor: pointer;
-			transition: background 0.2s, color 0.2s, border-color 0.2s, opacity 0.2s;
-		}
-		.vote-btn:hover {
-			background: rgba(33, 150, 243, 0.25);
-			border-color: rgba(33, 150, 243, 0.55);
-		}
-		.vote-btn.voted {
-			background: rgba(76,175,80,0.15);
-			color: #4caf50 !important;
-			border: 1px solid rgba(76,175,80,0.35);
-			cursor: default;
-		}
-		.vote-btn:disabled { opacity: 0.8; cursor: default; }
-		/* .vote-btn and .vote-note are UNUSED as of 2026-09-20: the UK vote block
-		   that was their only consumer was removed from this page. Kept on purpose
-		   so the markup can be reused elsewhere — see the REMOVED note in the
-		   country-render function. */
-		.vote-note {
-			margin-top: 0.55rem;
-			font-size: 0.76rem;
-			opacity: 0.6;
-			font-style: italic;
-		}
+		
 
 		.cta-section {
 			text-align: center;
@@ -343,7 +302,7 @@
 			</div>
 
 			<h1>Global Coverage</h1>
-			<p class="coverage-meta">Check your country's availability &nbsp;&middot;&nbsp; Updated: July 2026</p>
+			<p class="coverage-meta">Check your country's availability &nbsp;&middot;&nbsp; Updated: December 2026</p>
 
 			<div class="globe-hero">
 				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
@@ -359,7 +318,7 @@
 
 			<div class="stats-row">
 				<div class="stat-box">
-					<div class="stat-num" style="color:#4caf50;">199</div>
+					<div class="stat-num" style="color:#4caf50;">201</div>
 					<div class="stat-label">Countries Covered</div>
 				</div>
 				<div class="stat-box">
@@ -367,7 +326,7 @@
 					<div class="stat-label">Sell From</div>
 				</div>
 				<div class="stat-box">
-					<div class="stat-num" style="color:#ff9800;">199</div>
+					<div class="stat-num" style="color:#ff9800;">201</div>
 					<div class="stat-label">Buy From</div>
 				</div>
 			</div>
@@ -388,7 +347,7 @@
 
 			<div class="cta-section">
 				<p id="cta-message">
-					Spare Parts Community connects sellers and buyers across <strong>199 countries</strong> worldwide.<br>
+					Spare Parts Community connects sellers and buyers across <strong>201 countries</strong> worldwide.<br>
 					Select your country above to see what's available for you.
 				</p>
 				<a href="/success.html" class="btn-join">Join Now →</a>
@@ -528,6 +487,7 @@
 			{cc:'BH',name:'Bahrain',cont:'AS'},
 			{cc:'BB',name:'Barbados',cont:'NA'},
 			{cc:'BE',name:'Belgium',cont:'EU'},
+			{cc:'BY',name:'Belarus',cont:'EUR'},
 			{cc:'BZ',name:'Belize',cont:'NA'},
 			{cc:'BJ',name:'Benin',cont:'AF'},
 			{cc:'BM',name:'Bermuda',cont:'NA'},
@@ -636,7 +596,6 @@
 			{cc:'NR',name:'Nauru',cont:'OC'},
 			{cc:'NP',name:'Nepal',cont:'AS'},
 			{cc:'NL',name:'Netherlands',cont:'EU'},
-			{cc:'AN',name:'Netherlands Antilles',cont:'NA'},
 			{cc:'NC',name:'New Caledonia',cont:'OC'},
 			{cc:'NZ',name:'New Zealand',cont:'OC'},
 			{cc:'NI',name:'Nicaragua',cont:'NA'},
@@ -695,6 +654,7 @@
 			{cc:'TO',name:'Tonga',cont:'OC'},
 			{cc:'TT',name:'Trinidad & Tobago',cont:'NA'},
 			{cc:'TN',name:'Tunisia',cont:'AF'},
+			{cc:'TR',name:'Turkey',cont:'AS'},
 			{cc:'TM',name:'Turkmenistan',cont:'AS'},
 			{cc:'TC',name:'Turks & Caicos',cont:'NA'},
 			{cc:'TV',name:'Tuvalu',cont:'OC'},
@@ -709,6 +669,7 @@
 			{cc:'VE',name:'Venezuela',cont:'SA'},
 			{cc:'VN',name:'Vietnam',cont:'AS'},
 			{cc:'WF',name:'Wallis & Futuna',cont:'OC'},
+			{cc:'YE',name:'Yemen',cont:'AS'},
 			{cc:'ZM',name:'Zambia',cont:'AF'},
 			{cc:'ZW',name:'Zimbabwe',cont:'AF'}
 		];
@@ -738,36 +699,6 @@
 			return String.fromCodePoint(a) + String.fromCodePoint(b);
 		}
 
-		// UNUSED as of 2026-09-20 — its only caller (the UK vote button on this page)
-		// was removed when the UK became open to private sellers. Kept intact so the
-		// button can be dropped into another page; render
-		//   <button id="uk-vote-btn" class="vote-btn" onclick="voteUkPrivates()">…</button>
-		//   <div id="uk-vote-msg" class="vote-note"></div>
-		// Exposed on window so the inline onclick (injected into innerHTML) can call it.
-		window.voteUkPrivates = function() {
-			var btn = document.getElementById('uk-vote-btn');
-			if (!btn || btn.getAttribute('data-voted')) return;
-			btn.disabled = true;
-			fetch('https://webhooks.partcollector.com/api/coverage/vote', { method: 'POST' })
-				.then(function (r) { return r.json(); })
-				.then(function (d) {
-					btn.textContent = '✅ Voted';
-					btn.classList.add('voted');
-					btn.setAttribute('data-voted', '1');
-					var msg = document.getElementById('uk-vote-msg');
-					if (msg) {
-						if (d && d.already) { msg.textContent = 'You\'ve already voted today — thank you!'; }
-						else { msg.textContent = 'Thanks for voting!'; }
-					}
-				})
-				.catch(function () {
-					btn.disabled = false;
-					btn.textContent = '🗳️ Vote to enable Private sellers in the future';
-					var msg = document.getElementById('uk-vote-msg');
-					if (msg) msg.textContent = 'Could not vote right now — please try again.';
-				});
-		};
-
 		window.onCountryChange = function(value) {
 			var card = document.getElementById('result-card');
 			var title = document.getElementById('result-title');
@@ -780,7 +711,7 @@
 				card.classList.remove('visible');
 				extraInfo.style.display = '';
 				extraInfo.innerHTML = '';
-				ctaMsg.innerHTML = 'Spare Parts Community connects sellers and buyers across <strong>199 countries</strong> worldwide.<br>Select your country above to see what\'s available for you.';
+				ctaMsg.innerHTML = 'Spare Parts Community connects sellers and buyers across <strong>201 countries</strong> worldwide.<br>Select your country above to see what\'s available for you.';
 				return;
 			}
 
@@ -817,27 +748,11 @@
 			if (canSell && CROSS_BORDER_ONLY.has(cc)) {
 				cbWarning = '<div class="coverage-highlight" style="margin-top:0;margin-bottom:1rem;">⚠️ <strong>International Sales Only</strong> — PayPal only supports cross-border payouts for this country. Sellers from this country can sell to international buyers but <strong>not</strong> domestically.</div>';
 			}
-			// ── REMOVED 2026-09-20 — the UK is no longer company-only ────────
-			// This block rendered, for GB only:
-			//   * the UK-sellers company-only warning and
-			//   * the "🗳️ Vote to enable Private sellers in the future" button.
-			// UK private sellers — and UK companies without a verified VAT number — may
-			// now onboard like everyone else. Where they may BUY is enforced inside the
-			// platform instead: a UK seller without a verified HMRC VAT number buys
-			// through the Discord Premium App (see core/uk_vat_gate.py).
-			//
-			// The vote machinery is deliberately KEPT in this file for reuse elsewhere:
-			// the .vote-btn/.vote-note rules near the top of the stylesheet and
-			// window.voteUkPrivates() further down. Nothing calls them now, so they
-			// render nothing.
-			//
-			// To drop this block into another page, restore it verbatim:
-			//   if (cc === 'GB' && canSell) {
-			//     cbWarning += '<div class="coverage-highlight" style="margin-top:0;margin-bottom:1rem;">🇬🇧 <strong>UK Sellers must be a company.</strong> Only companies can sell from the United Kingdom on Spare Parts Community. Private sellers are not accepted for UK-based selling.</div>';
-			//     cbWarning += '<div style="margin-top:1rem;"><button id="uk-vote-btn" type="button" class="vote-btn" onclick="voteUkPrivates()">🗳️ Vote to enable Private sellers in the future</button><div id="uk-vote-msg" class="vote-note"></div></div>';
-			//   }
-
-			var schemes = [];
+			// REMOVED 2026-09-20 — the old UK company-only warning and its
+                        // "Vote to enable Private sellers" button. UK sellers onboard like
+                        // everyone else; where a UK seller without a verified HMRC VAT number may
+                        // BUY is enforced in the platform (core/uk_vat_gate.py).
+                        var schemes = [];
 			schemes.push({label:'VAT / GST Registration',avail:true,desc:'Available for business sellers with a valid tax number'});
 			if (isEU) schemes.push({label:'EU OSS',avail:canSell,desc:'One-Stop Shop \u2014 EU sellers selling to other EU countries'});
 			// 2026-09-20 — the EU does not let a private (non-business) account hold a

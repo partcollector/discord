@@ -1,5 +1,8 @@
 @import url(fontawesome-all.min.css);
-@import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:300italic,600italic,300,600");
+/* 2026-12-30 (owner) — Source Sans Pro is SELF-HOSTED (assets/webfonts/sourcesanspro/).
+   The old @import pulled the font from fonts.googleapis.com / fonts.gstatic.com on every
+   page load, sending the visitor IP to Google (GDPR). No third-party request any more. */
+@import url("../webfonts/sourcesanspro/sourcesanspro.css");
 
 /*
 	Dimension by HTML5 UP

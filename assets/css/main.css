@@ -1744,3 +1744,45 @@ input, select, textarea {
         max-width: 100%;
     }
 }
+
+/* ---------------------------------------------------------------------------
+   2026-12-30 (owner) — ULTRA-NARROW screens (280–300 px, e.g. Galaxy Fold
+   cover display). The legal / coverage cards had a fixed-width logo and
+   uppercase headings with big letter-spacing ("REFUND & CANCELLATION"),
+   both wider than the card -> the page scrolled sideways.
+   --------------------------------------------------------------------------- */
+@media screen and (max-width: 480px) {
+    .coverage-logo img {
+        width: 260px;
+        max-width: 100% !important;
+        height: auto;
+    }
+    .legal-logo img {
+        width: 180px;
+        max-width: 100% !important;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 340px) {
+    .legal-page h1,
+    .coverage-page h1,
+    .notfound-card h1 {
+        letter-spacing: 0.12rem !important;
+    }
+    .legal-page h2,
+    .coverage-page h2 {
+        letter-spacing: 0.06rem !important;
+    }
+    .legal-page h1,
+    .legal-page h2,
+    .legal-page h3,
+    .legal-page p,
+    .legal-page li,
+    .legal-page td,
+    .legal-page th,
+    .coverage-page h1,
+    .coverage-page p {
+        overflow-wrap: anywhere;
+    }
+}

@@ -1,0 +1,35 @@
+Part Collector — third-party credits and licences
+=================================================
+
+This site is built on, and includes, the following third-party works.
+Every notice below is kept in the source files and/or on the page as the
+respective licence requires.
+
+1) Design: "Dimension" by HTML5 UP — https://html5up.net
+   Licence: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+            https://creativecommons.org/licenses/by/3.0/
+   Full licence text: LICENSE.txt (also at https://www.partcollector.com/LICENSE.txt)
+   Credit shown in the footer of every page: "Design: HTML5 UP".
+   The layout, CSS and main.js were adapted for Part Collector.
+
+2) Responsive Tools (util.js, browser.js, breakpoints.js) — https://github.com/ajlkn/responsive-tools
+   Licence: MIT — Copyright (c) @ajlkn
+   The full MIT notice is kept as a header comment in each of the three files
+   (assets/js/util.js, assets/js/browser.min.js, assets/js/breakpoints.min.js).
+
+3) jQuery 3.6.0 — https://jquery.com
+   Licence: MIT — Copyright OpenJS Foundation and other contributors
+   Header notice kept in assets/js/jquery.min.js.
+
+4) Source Sans Pro (self-hosted) — https://github.com/adobe-fonts/source-sans
+   Licence: SIL Open Font License 1.1
+   Licence text: assets/webfonts/sourcesanspro/OFL.txt
+
+5) Cloudflare Turnstile (contact form spam protection) — https://www.cloudflare.com
+   Loaded from https://challenges.cloudflare.com. No cookies.
+
+Removed on 2026-12-30
+---------------------
+Font Awesome Free 5.x was removed together with the unused template demo
+section: it was only used by that hidden demo and is no longer shipped, so no
+icon attribution is required any more.

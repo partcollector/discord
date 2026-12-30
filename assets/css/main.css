@@ -1,4 +1,6 @@
-@import url(fontawesome-all.min.css);
+/* 2026-12-30 (owner) — Font Awesome removed: it was only used by the dead
+   "#elements" demo article, so the site loads it no more (no CC BY 4.0 icon
+   credit needed, ~3 MB lighter). */
 /* 2026-12-30 (owner) — Source Sans Pro is SELF-HOSTED (assets/webfonts/sourcesanspro/).
    The old @import pulled the font from fonts.googleapis.com / fonts.gstatic.com on every
    page load, sending the visitor IP to Google (GDPR). No third-party request any more. */

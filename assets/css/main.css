@@ -86,7 +86,9 @@ input, select, textarea {
 	@media screen and (max-width: 480px) {
 
 		html, body {
-			min-width: 320px;
+			/* 2026-12-30 (owner) — was 320px: ultra-narrow screens (Galaxy Fold
+			   cover = 280px CSS px) scrolled sideways because of it. */
+			min-width: 280px;
 		}
 
 	}

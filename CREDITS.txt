@@ -33,3 +33,23 @@ Removed on 2026-12-30
 Font Awesome Free 5.x was removed together with the unused template demo
 section: it was only used by that hidden demo and is no longer shipped, so no
 icon attribution is required any more.
+
+Trademarks of the services we use
+---------------------------------
+The "Powered & Protected By" strip on the homepage shows the marks of the
+services this project runs on, used nominatively (unmodified, small, secondary
+placement) to link to each service's official site:
+
+  Discord      https://discord.com
+  PayPal       https://www.paypal.com
+  Cloudflare   https://www.cloudflare.com
+  Oracle Cloud https://www.oracle.com/cloud/
+  Redis        https://redis.io
+  GitHub       https://github.com
+
+These marks are trademarks of their respective owners and are not covered by
+any licence granted to Part Collector. No endorsement, sponsorship or
+affiliation is implied.
+
+Oracle, Java, MySQL, and NetSuite are registered trademarks of Oracle and/or its
+affiliates. Other names may be trademarks of their respective owners.

@@ -229,7 +229,7 @@
 
 			<!-- 2 -->
 			<h2>2. Data We Collect</h2>
-			<p>Part Collector operates exclusively within Discord. We collect the minimum data required to operate the Community. Buyers&rsquo; search activity, messages, and communications are handled entirely through Discord and are not stored by us. However, to enforce the Community Terms of Service and maintain a complete legal record for dispute resolution, we record the minimum data listed below for all users (both buyers and sellers) who interact with the Community.</p>
+			<p>Part Collector operates exclusively within Discord. We collect the minimum data required to operate the Community. Buyers&rsquo; search activity stays inside Discord and is not stored by us; messages you write in the order messenger are stored by us until either side deletes them (see section 7). To enforce the Community Terms of Service and maintain a record for dispute resolution, we record the minimum data listed below for all users (both buyers and sellers) who interact with the Community.</p>
 			<table class="legal-table">
 				<thead>
 					<tr>
@@ -244,13 +244,7 @@
 						<td><strong>Discord Identity</strong></td>
 						<td>Discord user ID, username</td>
 						<td>Discord bot interaction at server entry</td>
-						<td>Sellers</td>
-					</tr>
-					<tr>
-						<td><strong>Seller Payment Email</strong></td>
-						<td>PayPal email address (entered by the seller)</td>
-						<td>Seller-provided</td>
-						<td>Sellers only</td>
+						<td>All Community users (buyers and sellers)</td>
 					</tr>
 					<tr>
 						<td><strong>Business / Tax Identity</strong></td>
@@ -289,6 +283,12 @@
 						<td>Buyers who opt to provide VAT details for business-to-business purchases</td>
 					</tr>
 					<tr>
+						<td><strong>Order Messages</strong></td>
+						<td>Messages you send and receive with the other party through the order messenger, and the state of that conversation</td>
+						<td>Written by you in the bot</td>
+						<td>Buyers and sellers who use the order messenger</td>
+					</tr>
+					<tr>
 						<td><strong>Tax Audit Log</strong></td>
 						<td>Per-order: invoice ID, seller and buyer IDs and countries, tax scheme applied, VAT rate, VAT amount, subtotal, shipping cost, total, currency, exemption reason, the buyer's and the seller's VAT identification numbers used on the sale, and any EU customs duty charged</td>
 						<td>Generated automatically at checkout for every transaction; stored with the order so it can be explained, and not reported to any tax authority</td>
@@ -300,6 +300,7 @@
 
 			<!-- 3 -->
 			<h2>3. Lawful Basis for Processing</h2>
+			<p>Section 7 below states how long each item is kept. This table states the legal ground on which we process it.</p>
 			<table class="legal-table">
 				<thead>
 					<tr>
@@ -309,28 +310,28 @@
 				</thead>
 				<tbody>
 					<tr>
-						<td>Account and profile data (seller or buyer: PayPal email, VAT details, tax scheme flags, shipping profile, listings, address)</td>
-						<td>Until the user deletes the account (&ldquo;&#9881;&#65039; Setup Shipping&rdquo; &rarr; &ldquo;Delete Account&rdquo;, or &ldquo;&#9878;&#65039; Legal &amp; Privacy&rdquo; &rarr; &ldquo;Request Deletion&rdquo;), or upon written request</td>
+						<td>Running your account: your listings, your cart, the order calculation (price, shipping and any tax you declared) and the order messenger</td>
+						<td>Performance of a contract with you &mdash; Art. 6(1)(b) GDPR</td>
 					</tr>
 					<tr>
-						<td>Per-order tax decision records</td>
-						<td>Kept with the order for as long as the account exists. There is no statutory retention period: Part Collector is a calculator, not the supplier, so no tax archive is kept</td>
+						<td>Keeping the consent, tick-acknowledgement, tax-decision and subscription records we must be able to show if a sale is disputed</td>
+						<td>Our legitimate interest in establishing, exercising or defending legal claims &mdash; Art. 6(1)(f); where a law obliges us to keep a record, legal obligation &mdash; Art. 6(1)(c)</td>
 					</tr>
 					<tr>
-						<td>Subscription and payment records</td>
-						<td>For as long as the account exists, and afterwards only the billing record (tier, price, dates and a deletion marker) needed to answer a chargeback, dispute or legal claim. The tier subscription is bought and billed by Discord under Discord's own records; Part Collector receives no subscription payment</td>
+						<td>Keeping the Community safe: fraud, abuse and spam prevention, enforcing the Community rules</td>
+						<td>Our legitimate interest in protecting the Community and the service &mdash; Art. 6(1)(f)</td>
 					</tr>
 					<tr>
-						<td>Terms of Service consent and tier-acknowledgment records</td>
-						<td>For as long as the account exists, and beyond it only while needed to establish, exercise or defend a legal claim</td>
+						<td>Answering messages sent through the website contact form or the bot, and handling legal-rights requests</td>
+						<td>Our legitimate interest in answering you &mdash; Art. 6(1)(f); where the request concerns your own account, performance of a contract &mdash; Art. 6(1)(b)</td>
 					</tr>
 					<tr>
-						<td>Discord identity (user ID, username)</td>
-						<td>Until the account is deleted</td>
+						<td>Optional consents you give in the bot (for example tax-refresh reminders)</td>
+						<td>Your consent &mdash; Art. 6(1)(a), which you can withdraw at any time</td>
 					</tr>
 					<tr>
-						<td>Chat messages exchanged through the messenger</td>
-						<td>Until either side deletes them. Deletion is immediate. Payment disputes are handled inside PayPal</td>
+						<td>Security and access logs of the Discord bot and the website</td>
+						<td>Our legitimate interest in securing the service &mdash; Art. 6(1)(f)</td>
 					</tr>
 				</tbody>
 			</table>
@@ -338,8 +339,7 @@
 			<!-- 4 -->
 			<h2>4. How We Use Your Data</h2>
 			<ul>
-				<li>To create PayPal payment links for your subscription billing (where Part Collector is the merchant and receives the tier fee via PayPal);</li>
-				<li>To create PayPal checkout orders for purchases from sellers, using the seller&rsquo;s verified PayPal email as the payee so the buyer pays the seller directly via PayPal. Funds go directly to the seller&rsquo;s PayPal account; Orders carry no Community fee;</li>
+				<li>To create the PayPal checkout order for a purchase from a seller, using the payment link the seller supplied, so the buyer pays the seller directly via PayPal. Funds go directly to the seller&rsquo;s PayPal account; Orders carry no Community fee;</li>
 				<li>To automatically calculate the tax on a sale from the declarations the seller has made and the figures the seller accepted or entered &mdash; EU VAT, EU OSS, IOSS, UK VAT, Norway VOEC, GST and the rest;</li>
 				<li>To remove or apply VAT on invoices for VAT-registered business sellers and buyers, including B2B reverse-charge exemptions;</li>
 				<li>To keep a record of how the tax on each order was calculated, so the order, the invoice and any question about it can be answered. It is not a statutory tax archive and is not reported to any tax authority;</li>
@@ -377,7 +377,7 @@
 				</thead>
 				<tbody>
 					<tr>
-						<td>Account and profile data (seller or buyer: PayPal email, VAT details, tax scheme flags, shipping profile, listings, address)</td>
+						<td>Account and profile data (seller or buyer: Discord ID, country and, where you gave them, VAT details, tax scheme flags, shipping profile and listings)</td>
 						<td>Until the user deletes the account (&ldquo;&#9881;&#65039; Setup Shipping&rdquo; &rarr; &ldquo;Delete Account&rdquo;, or &ldquo;&#9878;&#65039; Legal &amp; Privacy&rdquo; &rarr; &ldquo;Request Deletion&rdquo;), or upon written request</td>
 					</tr>
 					<tr>
@@ -402,7 +402,7 @@
 					</tr>
 				</tbody>
 			</table>
-			<p>When a seller deletes their account via the Discord bot (&ldquo;&#9881;&#65039; Setup Shipping&rdquo; &rarr; &ldquo;Delete Account&rdquo;), all seller profile data, listings, shipping credentials, and PayPal details are <strong>permanently and immediately deleted</strong>. Nothing is retained to satisfy a tax-accounting obligation: Part Collector is a calculator, not the supplier, so it keeps no tax archive and no chat archive.</p>
+			<p>When a seller deletes their account via the Discord bot (&ldquo;&#9881;&#65039; Setup Shipping&rdquo; &rarr; &ldquo;Delete Account&rdquo;), all seller profile data, listings, shipping settings and payment-link details are <strong>permanently and immediately deleted</strong>. Nothing is retained to satisfy a tax-accounting obligation: Part Collector is a calculator, not the supplier, so it keeps no tax archive and no chat archive.</p>
 
 			<!-- 8 -->
 			<h2>8. Your Rights</h2>
@@ -418,7 +418,7 @@
 				</div>
 				<div class="rights-item">
 					<strong>Right to Erasure (Art. 17)</strong>
-					<p><strong>Sellers:</strong> Use &ldquo;Delete Account&rdquo; in the Discord bot for immediate self-service deletion of all profile, listing, and PayPal data. <strong>Buyers:</strong> Submit a written request via our <a href="/#contact">contact form</a> (select Legal &amp; Privacy). Note: the Terms of Service consent records may be kept beyond the erasure request where necessary to establish, exercise or defend a legal claim (Art. 17(3)(e) GDPR). That is the complete retention.</p>
+					<p><strong>Sellers:</strong> use &ldquo;Delete Account&rdquo; in the Discord bot &mdash; it deletes your profile, tax declarations, shipping settings, payment-link details and listings immediately. <strong>Buyers:</strong> use &ldquo;Legal &amp; Privacy&rdquo; &rarr; &ldquo;Request Deletion&rdquo; in the bot. After deletion only the records named in section 7 survive, and only for as long as needed to establish, exercise or defend a legal claim (Art. 17(3)(e) GDPR): the Terms-acceptance and tier-acknowledgement consent records, and the subscription billing record (tier, price, dates and a deletion marker).</p>
 				</div>
 				<div class="rights-item">
 					<strong>Right to Restriction (Art. 18)</strong>
@@ -441,17 +441,17 @@
 					<p>Lodge a complaint with the CPDP (Bulgaria) or your national supervisory authority (EU).</p>
 				</div>
 			</div>
-			<p>To exercise any of the above rights, use the self-service &ldquo;Delete Account&rdquo; feature in the Discord bot, or submit a request via our <a href="/#contact">contact form</a> (select <strong>Legal &amp; Privacy</strong>). We will respond within <strong>30 days</strong>.</p>
+			<p>To exercise any of the above rights, use the self-service features in the Discord bot (&ldquo;Delete Account&rdquo; for sellers, &ldquo;Legal &amp; Privacy&rdquo; &rarr; &ldquo;Request Deletion&rdquo; for buyers). If you cannot use the bot, write to us through our <a href="/#contact">contact form</a> and select <strong>Legal &amp; Privacy</strong>. We will respond within <strong>30 days</strong>.</p>
 
 			<!-- 9 -->
 			<h2>9. Cookies and Tracking</h2>
-                        <p><strong>We set no cookies, run no analytics, and load nothing from third parties on this website.</strong></p>
+                        <p><strong>We set no cookies and run no analytics. The only third-party code on this website is Cloudflare&rsquo;s bot check on the contact form.</strong></p>
                         <ul>
                                 <li><strong>Cookies:</strong> none. partcollector.com sets no cookies and stores nothing on your device (no local storage, no session storage).</li>
                                 <li><strong>Analytics and advertising:</strong> none. No Google Analytics, no advertising networks, no pixels and no third-party tracking scripts.</li>
-                                <li><strong>Self-hosted assets:</strong> fonts, styles, scripts and images are served from our own domain (www.partcollector.com), never from a third-party CDN.</li>
+                                <li><strong>Self-hosted assets:</strong> fonts, styles, scripts and images come from our own domain (www.partcollector.com). The single exception is the Cloudflare Turnstile script on the contact form, which the browser loads from challenges.cloudflare.com.</li>
                                 <li><strong>Cloudflare:</strong> the site is delivered through Cloudflare for CDN and security. Cloudflare may set a strictly necessary security cookie only when it has to run a bot or attack check; see <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare&rsquo;s Privacy Policy</a>.</li>
-                                <li><strong>Contact form:</strong> protected by Cloudflare Turnstile (spam protection, no cookies). The name, email address and message you submit are used only to answer your enquiry.</li>
+                                <li><strong>Contact form:</strong> protected by Cloudflare Turnstile (spam protection, no cookies). The Turnstile script is loaded from challenges.cloudflare.com on every visit to the home page, so Cloudflare sees your IP address and browser data there; Turnstile sets no cookie. The email address and message you submit are used only to answer your enquiry.</li>
                         </ul>
                         <p style="color:#ff4903;">Because we use no cookies and no other non-essential technology, no cookie consent banner is shown (ePrivacy Directive, Article 5(3)). If we ever introduce analytics or any other non-essential tool, we will ask for your consent first.</p>
 

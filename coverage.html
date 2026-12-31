@@ -448,9 +448,9 @@
 		var PROVINCE_COUNTRIES = new Set(['CA','US','BR']);
 
 		var PROVINCE_INFO = {
-			'CA': 'Canada has a federal GST of 5% plus provincial PST/HST/QST varying by province (0\u201310%). Combined rates range from 5% to 14.975%.',
+			'CA': 'Canada has a federal GST of 5% plus provincial PST/HST/QST varying by province. Combined rates range from 5% to 15%.',
 			'US': 'The United States has no federal VAT. Each state sets its own sales tax rate (0\u20137.25%). State-level rates apply based on the buyer\'s location.',
-			'BR': 'Brazil applies ICMS state tax at rates of 17\u201318% depending on the state of destination.'
+			'BR': 'Brazil applies ICMS state tax at rates of 17\u201323% depending on the state of destination.'
 		};
 
 		var CURRENCIES = {
@@ -753,7 +753,7 @@
                         // everyone else; where a UK seller without a verified HMRC VAT number may
                         // BUY is enforced in the platform (core/uk_vat_gate.py).
                         var schemes = [];
-			schemes.push({label:'VAT / GST Registration',avail:true,desc:'Available for business sellers with a valid tax number'});
+			schemes.push({label:'VAT / GST Registration',avail:canSell,desc:'Available for business sellers with a valid tax number'});
 			if (isEU) schemes.push({label:'EU OSS',avail:canSell,desc:'One-Stop Shop \u2014 EU sellers selling to other EU countries'});
 			// 2026-09-20 — the EU does not let a private (non-business) account hold a
 			// VIES VAT, so cross-border B2B selling there needs a Company account.
@@ -762,7 +762,7 @@
 			// for the EU. Outside the EU, voluntary domestic registration is a real option.
 			schemes.push({
 				label:'Private Seller VAT',
-				avail:canSell,
+				avail: canSell && !isEU,
 				desc: isEU
 					? 'Private sellers cannot be VAT-registered for cross-border sales - an EU business (Company) account is required'
 					: 'Private sellers can register voluntarily for domestic VAT/GST'
@@ -807,7 +807,7 @@
 				if (isEU) {
 					extraInfo.innerHTML = '<strong>\uD83D\uDCA1 Did you know?</strong> As an EU seller, you can use <strong>OSS</strong> to charge your buyer\'s country VAT rate on cross-border EU sales, simplifying your compliance.' + (MARGIN_SCHEME_LOCAL[cc] ? '<br><br><strong>\u267B\uFE0F Selling used parts?</strong> If you are a registered dealer buying second-hand parts from private individuals, you can sell them under the <strong>VAT margin scheme (' + MARGIN_SCHEME_LOCAL[cc] + ')</strong> \u2014 declare it in Account Setup, then mark each part <strong>Used</strong> or <strong>For Parts Only</strong>. No VAT is added on top of your price; you account for the VAT on your margin.' : '');
 				} else {
-					extraInfo.innerHTML = '<strong>\uD83D\uDCA1 Did you know?</strong> As a seller from <strong>' + name + '</strong>, you can register for the <strong>EU OSS</strong> scheme to expand your reach to buyers across the EU, UK, and Norway.';
+					extraInfo.innerHTML = '<strong>\uD83D\uDCA1 Did you know?</strong> As a seller from <strong>' + name + '</strong>, you may be able to register for <strong>IOSS</strong> and charge the VAT of the EU country the parcel is going to on consignments worth up to EUR 150. IOSS covers EU VAT only \u2014 it does not cover UK or Norwegian sales.';
 				}
 			} else {
 				ctaMsg.innerHTML = '<strong>' + name + '</strong> is available for <strong>purchasing</strong>. Selling is not yet enabled in your region \u2014 we evaluate new markets continuously.';

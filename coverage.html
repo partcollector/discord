@@ -410,7 +410,7 @@
 		// the VAT sits inside their price and no VAT is added on top of it. The UK,
 		// Norway, Switzerland and Singapore have their own equivalents. Only the
 		// countries in this map get the box on the page, each under its own local name
-		// so a dealer recognises it. Mirrors core/margin_scheme.py in the platform.
+		// so a dealer recognises it. Mirrors core/margin_scheme.py in the code.
 		var MARGIN_SCHEME_LOCAL = {
 			'AT':'Differenzbesteuerung',
 			'BE':'régime de la marge',
@@ -751,7 +751,7 @@
 			// REMOVED 2026-09-20 — the old UK company-only warning and its
                         // "Vote to enable Private sellers" button. UK sellers onboard like
                         // everyone else; where a UK seller without a verified HMRC VAT number may
-                        // BUY is enforced in the platform (core/uk_vat_gate.py).
+                        // BUY is enforced in the code (core/uk_vat_gate.py).
                         var schemes = [];
 			schemes.push({label:'VAT / GST Registration',avail:canSell,desc:'Available for business sellers with a valid tax number'});
 			if (isEU) schemes.push({label:'EU OSS',avail:canSell,desc:'One-Stop Shop \u2014 EU sellers selling to other EU countries'});
@@ -775,7 +775,7 @@
 			if (MARGIN_SCHEME_LOCAL[cc]) schemes.push({
 				label:'Used VAT Margin Scheme (' + MARGIN_SCHEME_LOCAL[cc] + ')',
 				avail:canSell,
-				desc:'Second-hand parts only \u2014 your price already contains the VAT you pay on your margin, so no VAT is added at checkout'
+				desc:'Second-hand parts only \u2014 your price already contains the VAT you pay on your margin, so no VAT is added in the inquiry'
 			});
 
 			var hasProvince = PROVINCE_COUNTRIES.has(cc);

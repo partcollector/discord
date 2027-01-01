@@ -250,7 +250,7 @@
 						<td><strong>Business / Tax Identity</strong></td>
 						<td>VAT/MVA registration number, ABN, NZBN, company name, tax country code; seller type classification (Company or Private); the EU OSS declaration; declared small-business exemption (national scheme, or EU SME &ldquo;EX&rdquo; number) and the date it was declared</td>
 						<td>Seller-provided and stored exactly as typed; not checked by us</td>
-						<td>Business sellers (EU, UK, Norway, Australia, New Zealand &mdash; as applicable)</td>
+						<td>Business sellers (EU, UK, Norway, Australia, New Zealand, Singapore, Malaysia, Chile, Canada, Brazil &mdash; as applicable)</td>
 					</tr>
 					<tr>
 						<td><strong>Seller Profile</strong></td>
@@ -283,6 +283,18 @@
 						<td>Buyers who opt to provide VAT details for business-to-business purchases</td>
 					</tr>
 					<tr>
+						<td><strong>Buyer Location &amp; Type</strong></td>
+						<td>Country, continent, state/province (only in the countries where it changes the tax &mdash; US, CA, BR), postal code, buyer type (private or company); a city is added only when you ask for a freight quote</td>
+						<td>Buyer-provided during Buyer Setup in the bot</td>
+						<td>Buyers only &mdash; and the seller of the item they ask about</td>
+					</tr>
+					<tr>
+						<td><strong>Order Record</strong></td>
+						<td>Invoice ID, item snapshot (title, price, quantity, currency), amounts, shipping method and cost, tracking number, courier and tracking link, the statuses and dates of the inquiry (sent, invoiced, paid, cancelled, returned, not received), and <strong>the PayPal invoice link the seller supplies</strong></td>
+						<td>Created by the calculator from your request list, and by the seller when he invoices you</td>
+						<td>Buyers and sellers who take part in the inquiry &mdash; each side keeps its own history</td>
+					</tr>
+					<tr>
 						<td><strong>Order Messages</strong></td>
 						<td>Messages you send and receive with the other party through the order messenger, and the state of that conversation</td>
 						<td>Written by you in the bot</td>
@@ -310,11 +322,11 @@
 				</thead>
 				<tbody>
 					<tr>
-						<td>Running your account: your listings, your cart, the order calculation (price, shipping and any tax you declared) and the order messenger</td>
+						<td>Running your account: your listings, your request list, the inquiry calculation (price, shipping and any tax you declared) and the order messenger</td>
 						<td>Performance of a contract with you &mdash; Art. 6(1)(b) GDPR</td>
 					</tr>
 					<tr>
-						<td>Keeping the consent, tick-acknowledgement, tax-decision and subscription records we must be able to show if a sale is disputed</td>
+						<td>Keeping the Terms-acceptance, tax-decision and subscription records we must be able to show if a sale is disputed</td>
 						<td>Our legitimate interest in establishing, exercising or defending legal claims &mdash; Art. 6(1)(f); where a law obliges us to keep a record, legal obligation &mdash; Art. 6(1)(c)</td>
 					</tr>
 					<tr>
@@ -341,8 +353,8 @@
 			<ul>
 				<li>To pass the seller&rsquo;s PayPal invoice to the buyer, using the payment link the seller supplied, so the buyer pays the seller directly via PayPal. Funds go directly to the seller&rsquo;s PayPal account; Orders carry no Community fee;</li>
 				<li>To automatically calculate the tax on a sale from the declarations the seller has made and the figures the seller accepted or entered &mdash; EU VAT, EU OSS, IOSS, UK VAT, Norway VOEC, GST and the rest;</li>
-				<li>To remove or apply VAT on invoices for VAT-registered business sellers and buyers, including B2B reverse-charge exemptions;</li>
-				<li>To keep a record of how the tax on each order was calculated, so the order, the invoice and any question about it can be answered. It is not a statutory tax archive and is not reported to any tax authority;</li>
+				<li>To remove or apply VAT on the calculated total for VAT-registered business sellers and buyers, including B2B reverse-charge exemptions;</li>
+				<li>To keep a record of how the tax on each inquiry was calculated, so the inquiry and any question about it can be answered. It is not a statutory tax archive and is not reported to any tax authority;</li>
 				<li>To display and manage your seller shipping profile, rates, tax scheme settings, and active listings;</li>
 				<li>To keep your subscription record while your account exists (the tier subscription is bought and billed by Discord, and Part Collector receives no subscription payment);</li>
 				<li>To enforce Community rules, resolve disputes, and prevent abuse;</li>
@@ -353,6 +365,7 @@
 			<h2>5. Data Sharing</h2>
 			<p>We share personal data only as strictly necessary:</p>
 			<ul>
+				<li><strong>Sellers:</strong> when you send an inquiry, the seller of that item sees your country, state (where it changes the tax), postal code, buyer type and any VAT number you declared &mdash; never your Discord name, your email address or your street address. The street address reaches the seller through your own PayPal invoice, not through us;</li>
 				<li><strong>PayPal:</strong> Payment for an order is made by the buyer to the seller through the PayPal invoice link we send, so PayPal handles the payment and its own processing. Tier purchases are billed by Discord Premium Apps, so no payment for a tier reaches us. Payment handling in both cases is governed by PayPal&rsquo;s and Discord&rsquo;s own <a href="https://www.paypal.com/uk/legalhub/privacy-full" target="_blank" rel="noopener">Privacy Policy</a>;</li>
 				<li><strong>ECB (European Central Bank):</strong> We fetch daily exchange rates from the ECB for currency conversion. No personal data is transmitted;</li>
 				<li><strong>OCI (Oracle Cloud Infrastructure):</strong> All Tool data is hosted on OCI servers in Turin, Italy (EU). See <a href="https://www.oracle.com/legal/privacy/" target="_blank" rel="noopener">Oracle&rsquo;s Privacy Policy</a>;</li>
@@ -363,7 +376,7 @@
 
 			<!-- 6 -->
 			<h2>6. Data Storage &amp; Location</h2>
-			<p>All personal data collected by Part Collector is stored exclusively on servers located within the <strong>European Economic Area</strong> (OCI Turin, Italy). Personal data is processed inside the EEA.</p>
+			<p>All personal data collected by Part Collector is stored exclusively on servers located within the <strong>European Economic Area</strong> (OCI Turin, Italy). The data is stored in the EEA; some processors (Cloudflare for the website and its bot check, Discord for the community itself) operate globally under their own safeguards.</p>
                     <p>PayPal operates as an independent data controller under its own privacy policy; please refer to it for information about its own data storage and international transfer practices.</p>
 
 			<!-- 7 -->
@@ -378,7 +391,7 @@
 				<tbody>
 					<tr>
 						<td>Account and profile data (seller or buyer: Discord ID, country and, where you gave them, VAT details, tax scheme flags, shipping profile and listings)</td>
-						<td>Until the user deletes the account (&ldquo;&#9881;&#65039; Setup Shipping&rdquo; &rarr; &ldquo;Delete Account&rdquo;, or &ldquo;&#9878;&#65039; Legal &amp; Privacy&rdquo; &rarr; &ldquo;Request Deletion&rdquo;), or upon written request</td>
+						<td>Until the user deletes the account (&ldquo;&#9881;&#65039; Setup Shipping&rdquo; &rarr; &ldquo;Delete My Account&rdquo;, or &ldquo;&#9878;&#65039; Legal &amp; Privacy&rdquo; &rarr; &ldquo;Request Deletion&rdquo;), or upon written request</td>
 					</tr>
 					<tr>
 						<td>Per-order tax decision records</td>
@@ -394,7 +407,7 @@
 					</tr>
 					<tr>
 						<td>Discord identity (user ID, username)</td>
-						<td>Until the account is deleted</td>
+						<td>Until the account is deleted &mdash; except the copy inside the Terms acceptance record, which is kept as stated above</td>
 					</tr>
 					<tr>
 						<td>Chat messages exchanged through the messenger</td>
@@ -402,7 +415,7 @@
 					</tr>
 				</tbody>
 			</table>
-			<p>When a seller deletes their account via the Discord bot (&ldquo;&#9881;&#65039; Setup Shipping&rdquo; &rarr; &ldquo;Delete Account&rdquo;), all seller profile data, listings, shipping settings and payment-link details are <strong>permanently and immediately deleted</strong>. Nothing is retained to satisfy a tax-accounting obligation: Part Collector is a calculator, not the supplier, so it keeps no tax archive and no chat archive.</p>
+			<p>When a seller deletes their account via the Discord bot (&ldquo;&#9881;&#65039; Setup Shipping&rdquo; &rarr; &ldquo;Delete My Account&rdquo;), all seller profile data, listings, shipping settings and payment-link details are <strong>permanently and immediately deleted</strong>. Nothing is retained to satisfy a tax-accounting obligation: Part Collector is a calculator, not the supplier, so it keeps no tax archive and no chat archive.</p>
 
 			<!-- 8 -->
 			<h2>8. Your Rights</h2>
@@ -418,7 +431,7 @@
 				</div>
 				<div class="rights-item">
 					<strong>Right to Erasure (Art. 17)</strong>
-					<p><strong>Sellers:</strong> use &ldquo;Delete Account&rdquo; in the Discord bot &mdash; it deletes your profile, tax declarations, shipping settings, payment-link details and listings immediately. <strong>Buyers:</strong> use &ldquo;Legal &amp; Privacy&rdquo; &rarr; &ldquo;Request Deletion&rdquo; in the bot. After deletion only what section 7 names survives: the record that you accepted the Terms of Service, the subscription billing record (tier, price, dates and a deletion marker), and the orders you took part in &mdash; the other side keeps their own history, and the tax calculation behind each order is stored with it. Your own messages are removed immediately; nothing is held for a dispute and no tax archive is kept.</p>
+					<p><strong>Sellers:</strong> use &ldquo;Delete My Account&rdquo; in the Discord bot &mdash; it deletes your profile, tax declarations, shipping settings, payment-link details and listings immediately. <strong>Buyers:</strong> use &ldquo;Legal &amp; Privacy&rdquo; &rarr; &ldquo;Request Deletion&rdquo; in the bot. After deletion only what section 7 names survives: the record that you accepted the Terms of Service, the subscription billing record (tier, price, dates and a deletion marker), and the orders you took part in &mdash; the other side keeps their own history, and the tax calculation behind each order is stored with it. Your own messages are removed immediately; nothing is held for a dispute and no tax archive is kept.</p>
 				</div>
 				<div class="rights-item">
 					<strong>Right to Restriction (Art. 18)</strong>
@@ -441,11 +454,11 @@
 					<p>Lodge a complaint with the CPDP (Bulgaria) or your national supervisory authority (EU).</p>
 				</div>
 			</div>
-			<p>To exercise any of the above rights, use the self-service features in the Discord bot (&ldquo;Delete Account&rdquo; for sellers, &ldquo;Legal &amp; Privacy&rdquo; &rarr; &ldquo;Request Deletion&rdquo; for buyers). If you cannot use the bot, write to us through our <a href="/#contact">contact form</a> and select <strong>Legal &amp; Privacy</strong>. We will respond within <strong>30 days</strong>.</p>
+			<p>To exercise any of the above rights, use the self-service features in the Discord bot (&ldquo;Delete My Account&rdquo; for sellers, &ldquo;Legal &amp; Privacy&rdquo; &rarr; &ldquo;Request Deletion&rdquo; for buyers). If you cannot use the bot, write to us through our <a href="/#contact">contact form</a> and select <strong>Legal &amp; Privacy</strong>. We will respond within <strong>30 days</strong>.</p>
 
 			<!-- 9 -->
 			<h2>9. Cookies and Tracking</h2>
-                        <p><strong>We set no cookies and run no analytics. The only third-party code on this website is Cloudflare&rsquo;s bot check on the contact form.</strong></p>
+                        <p><strong>We set no cookies of our own and run no analytics. The only third-party code on this website is Cloudflare&rsquo;s bot check on the contact form.</strong></p>
                         <ul>
                                 <li><strong>Cookies:</strong> none. partcollector.com sets no cookies and stores nothing on your device (no local storage, no session storage).</li>
                                 <li><strong>Analytics and advertising:</strong> none. No Google Analytics, no advertising networks, no pixels and no third-party tracking scripts.</li>

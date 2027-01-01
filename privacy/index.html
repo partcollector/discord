@@ -231,7 +231,7 @@
 
 			<!-- 2 -->
 			<h2>2. Data We Collect</h2>
-			<p>Part Collector operates exclusively within Discord. We collect the minimum data required to operate the Community. <strong>We never ask a buyer for a street address or for an email address:</strong> a buyer gives a country and, in the United States, a state and ZIP code. Buyers&rsquo; search activity stays inside Discord and is not stored by us; messages you write in the order messenger are stored by us until either side deletes them (see section 7). To enforce the Community Terms of Service and maintain a record for dispute resolution, we record the minimum data listed below for all users (both buyers and sellers) who interact with the Community.</p>
+			<p>Part Collector operates exclusively within Discord. We collect the minimum data required to operate the Community. <strong>We never ask a buyer for a street address or for an email address</strong> &mdash; the only e-mail we receive is what you type into the contact form: a buyer gives a country and, in the United States, a state and ZIP code. Buyers&rsquo; search activity stays inside Discord and is not stored by us; messages you write in the order messenger are stored by us until either side deletes them (see section 7). To enforce the Community Terms of Service and maintain a record for dispute resolution, we record the minimum data listed below for all users (both buyers and sellers) who interact with the Community.</p>
 			<table class="legal-table">
 				<thead>
 					<tr>
@@ -247,6 +247,12 @@
 						<td>Discord user ID, username</td>
 						<td>Discord bot interaction at server entry</td>
 						<td>All Community users (buyers and sellers)</td>
+					</tr>
+					<tr>
+						<td><strong>Join-Gate Verification</strong></td>
+						<td>Discord OAuth scope <em>connections</em> &mdash; whether a <strong>verified PayPal account is linked</strong> to your Discord profile &mdash; and the two-factor (2FA) flag. We store only the outcome of the check (passed, or why it did not); your PayPal e-mail address is never read or stored</td>
+						<td>Read once when you join; the result is stored with the account</td>
+						<td>Everyone who joins the Community</td>
 					</tr>
 					<tr>
 						<td><strong>Business / Tax Identity</strong></td>
@@ -367,7 +373,9 @@
 			<h2>5. Data Sharing</h2>
 			<p>We share personal data only as strictly necessary:</p>
 			<ul>
-				<li><strong>Sellers:</strong> when you send an inquiry, the seller of that item sees your country, state (where it changes the tax), postal code, buyer type and any VAT number you declared &mdash; never your Discord name, your email address or your street address. The street address reaches the seller through your own PayPal invoice, not through us;</li>
+				<li><strong>Sellers:</strong> when you send an inquiry, the seller of that item sees your country, state (where it changes the tax), postal code, buyer type and any VAT number you declared, plus the city and postal code you typed if you asked for a freight quote &mdash; never your Discord name, your email address or your street address. The street address reaches the seller through your own PayPal invoice, not through us;</li>
+				<li><strong>Buyers:</strong> the buyer of an item you list sees what you published (title, photographs, price, condition, shipping terms), the status of his inquiry, and anything you write to him in the messenger;</li>
+				<li><strong>Discord:</strong> the Community runs on Discord, so every message, listing, button press and bot interaction passes through Discord and is stored by Discord as the platform operator. See <a href="https://discord.com/privacy" target="_blank" rel="noopener">Discord&rsquo;s Privacy Policy</a>;</li>
 				<li><strong>PayPal:</strong> Payment for an order is made by the buyer to the seller through the PayPal invoice link we send, so PayPal handles the payment and its own processing. Tier purchases are billed by Discord Premium Apps, so no payment for a tier reaches us. Payment handling in both cases is governed by PayPal&rsquo;s and Discord&rsquo;s own <a href="https://www.paypal.com/uk/legalhub/privacy-full" target="_blank" rel="noopener">Privacy Policy</a>;</li>
 				<li><strong>ECB (European Central Bank):</strong> We fetch daily exchange rates from the ECB for currency conversion. No personal data is transmitted;</li>
 				<li><strong>OCI (Oracle Cloud Infrastructure):</strong> All Tool data is hosted on OCI servers in Turin, Italy (EU). See <a href="https://www.oracle.com/legal/privacy/" target="_blank" rel="noopener">Oracle&rsquo;s Privacy Policy</a>;</li>
@@ -378,7 +386,7 @@
 
 			<!-- 6 -->
 			<h2>6. Data Storage &amp; Location</h2>
-			<p>All personal data collected by Part Collector is stored exclusively on servers located within the <strong>European Economic Area</strong> (OCI Turin, Italy). The data is stored in the EEA; some processors (Cloudflare for the website and its bot check, Discord for the community itself) operate globally under their own safeguards.</p>
+			<p>Our database is hosted on servers in the <strong>European Economic Area</strong> (OCI Turin, Italy). Not every flow passes through it: the Community itself runs on <strong>Discord</strong>, which carries messages and bot interactions worldwide, the website is served through <strong>Cloudflare</strong>, and what you write in the contact form reaches us as an ordinary e-mail. Where data leaves the EEA we rely on the European Commission&rsquo;s Standard Contractual Clauses and on Discord&rsquo;s data-processing terms; you may ask us for a copy through the contact form.</p>
                     <p>PayPal operates as an independent data controller under its own privacy policy; please refer to it for information about its own data storage and international transfer practices.</p>
 
 			<!-- 7 -->
@@ -397,7 +405,7 @@
 					</tr>
 					<tr>
 						<td>Per-order tax decision records</td>
-						<td>Kept with the order, and with the other side&rsquo;s copy of that order after your account is deleted, because the transaction record is shared. There is no statutory retention period: Part Collector is a calculator, not the supplier, so no tax archive is kept</td>
+						<td>Kept with the order for as long as the account that holds the order exists; the other side&rsquo;s copy stays with his account after yours is deleted, because the transaction record is shared. There is no statutory retention period: Part Collector is a calculator, not the supplier, so no tax archive is kept</td>
 					</tr>
 					<tr>
 						<td>Subscription and payment records</td>
@@ -415,9 +423,21 @@
 						<td>Chat messages exchanged through the messenger</td>
 						<td>Until either side deletes them. Deletion is immediate. Payment disputes are handled inside PayPal</td>
 					</tr>
+					<tr>
+						<td>Contact-form message (arrives as an ordinary e-mail, not stored in the database)</td>
+						<td>Kept in our mailbox while the request is open and for a short time afterwards to evidence it, then deleted</td>
+					</tr>
+					<tr>
+						<td>Support ticket</td>
+						<td>Kept while the ticket is open and afterwards as the record of that request</td>
+					</tr>
+					<tr>
+						<td>Security and access logs of the bot and the website</td>
+						<td>A short rolling period &mdash; the log files are rotated</td>
+					</tr>
 				</tbody>
 			</table>
-			<p>When a seller deletes their account via the Discord bot (&ldquo;&#9881;&#65039; Setup Shipping&rdquo; &rarr; &ldquo;Delete My Account&rdquo;), all seller profile data, listings, shipping settings and payment-link details are <strong>permanently and immediately deleted</strong>. Nothing is retained to satisfy a tax-accounting obligation: Part Collector is a calculator, not the supplier, so it keeps no tax archive and no chat archive.</p>
+			<p>When a seller deletes their account via the Discord bot (&ldquo;&#9881;&#65039; Setup Shipping&rdquo; &rarr; &ldquo;Delete My Account&rdquo;), all seller profile data, listings, shipping settings and payment-link details are <strong>deleted at once</strong>. The <strong>order records you took part in stay</strong>, as section 7 explains, because the other side keeps his own copy; our nightly database backups are overwritten after about two weeks (15 copies are kept). Nothing is retained to satisfy a tax-accounting obligation: Part Collector is a calculator, not the supplier, so it keeps no tax archive and no chat archive.</p>
 
 			<!-- 8 -->
 			<h2>8. Your Rights</h2>
@@ -480,7 +500,7 @@
 
 			<!-- 12 -->
 			<h2>12. Changes to This Policy</h2>
-			<p>We may update this Privacy Policy periodically. Significant changes will be notified via the Discord server and/or DM at least 14 days before taking effect. The current Policy is always accessible at <a href="/privacy/">partcollector.com/privacy</a>.</p>
+			<p>We may update this Privacy Policy periodically. Significant changes will be notified via the Discord server and/or DM at least 15 days before taking effect. The current Policy is always accessible at <a href="/privacy/">partcollector.com/privacy</a>.</p>
 
 			<!-- 13 -->
 			<h2>13. Contact &amp; Supervisory Authority</h2>
